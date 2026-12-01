@@ -9,8 +9,21 @@ Get them from **https://famcue.app/baixar**, or directly here:
 | Samsung TV (Tizen 4+, 2018 models and newer) | [Famcue.wgt](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.wgt) | Install with Apps2Samsung or Tizen Studio. |
 | LG TV (webOS 4+, 2018 models and newer) | [Famcue.ipk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.ipk) | Install in webOS Developer Mode (webOS Dev Manager or ares-install). |
 | Android 7+ | [Famcue.apk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.apk) | Allow installing apps from this source when asked. |
+| iPhone and iPad (iOS 15+) | [Famcue.ipa](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.ipa) | Not signed: install it with AltStore or SideStore (see below). |
 | Windows 10 / 11 | [Famcue-Setup.exe](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue-Setup.exe) | Not code-signed: if SmartScreen warns, choose *More info* > *Run anyway*. |
 | Linux x86_64 (Ubuntu 22.04, Debian 12, Fedora 38 or newer) | [Famcue.AppImage](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.AppImage) | Make it executable and open it; if it does not start, install libfuse2. |
+
+### iPhone and iPad
+
+The iPhone app is installed with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io),
+which sign it on your phone with your own Apple ID (free) and renew it every 7 days.
+Add the Famcue source in AltStore or SideStore (Sources > +):
+
+```
+https://raw.githubusercontent.com/VMrenato/famcue-downloads/main/apps.json
+```
+
+New versions then show up in AltStore or SideStore by themselves.
 
 All versions are on the [Releases](https://github.com/VMrenato/famcue-downloads/releases) page.
 

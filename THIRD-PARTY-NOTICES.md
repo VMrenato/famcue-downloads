@@ -25,6 +25,25 @@ program and is not linked into Famcue.
   source code of the mpv build we distribute, for at least three years after
   the last release that includes it.
 
+## iPhone and iPad app: libmpv and FFmpeg (player)
+
+The iPhone app includes libmpv and FFmpeg, built under the GNU Lesser General
+Public License (LGPL) by the MPVKit project (https://github.com/mpvkit/MPVKit,
+release `1.1.0-n9.0.2`, its LGPL product `MPVKit`), together with the
+libraries that build uses (libplacebo, libass, FreeType, FriBidi, HarfBuzz,
+dav1d, MoltenVK and others, under LGPL, BSD, MIT, Apache-2.0 or similar
+licenses). They are not modified by Famcue.
+
+- mpv (libmpv): LGPL version 2.1 or later, https://github.com/mpv-player/mpv
+- FFmpeg: LGPL version 2.1 or later, https://ffmpeg.org
+- Build scripts and the sources they use: https://github.com/mpvkit/MPVKit
+- These libraries are linked statically into the app. On request to
+  contato@famcue.app we will provide the object files of Famcue needed to
+  relink the app with a modified version of these libraries, and the
+  complete corresponding source code of the libraries we distribute, for at
+  least three years after the last release that includes them.
+- License texts: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
 ## All apps
 
 | Component | License |
@@ -34,7 +53,7 @@ program and is not linked into Famcue.
 | fflate | MIT |
 | qrcode-generator | MIT |
 | core-js | MIT |
-| Capacitor (Android app) | MIT |
+| Capacitor (Android and iPhone apps) | MIT |
 | Tauri (Windows app) | MIT / Apache-2.0 |
 | Microsoft Edge WebView2 (Windows app, system component) | Microsoft Software License |
 
