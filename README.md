@@ -6,11 +6,13 @@ Get them from **https://famcue.app/baixar**, or directly here:
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| Samsung TV (Tizen 4+, 2018 models and newer) | [Famcue.wgt](https://github.com/VMrenato/famcue-downloads/raw/main/Famcue.wgt) | Install with Apps2Samsung or Tizen Studio. |
-| Android 7+ | [Famcue.apk](https://github.com/VMrenato/famcue-downloads/raw/main/Famcue.apk) | Allow installing apps from this source when asked. |
-| Windows 10 / 11 | [Famcue-Setup.exe](https://github.com/VMrenato/famcue-downloads/raw/main/Famcue-Setup.exe) | Not code-signed: if SmartScreen warns, choose *More info* > *Run anyway*. |
+| Samsung TV (Tizen 4+, 2018 models and newer) | [Famcue.wgt](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.wgt) | Install with Apps2Samsung or Tizen Studio. |
+| Android 7+ | [Famcue.apk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.apk) | Allow installing apps from this source when asked. |
+| Windows 10 / 11 | [Famcue-Setup.exe](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue-Setup.exe) | Not code-signed: if SmartScreen warns, choose *More info* > *Run anyway*. |
 
-Check a file against [SHA256SUMS.txt](SHA256SUMS.txt), for example on Windows:
+All versions are on the [Releases](https://github.com/VMrenato/famcue-downloads/releases) page.
+
+Check a file against [SHA256SUMS.txt](https://github.com/VMrenato/famcue-downloads/releases/latest/download/SHA256SUMS.txt), for example on Windows:
 
 ```
 Get-FileHash .\Famcue-Setup.exe -Algorithm SHA256
