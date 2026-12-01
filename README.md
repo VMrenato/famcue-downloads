@@ -9,6 +9,7 @@ Get them from **https://famcue.app/baixar**, or directly here:
 | Samsung TV (Tizen 4+, 2018 models and newer) | [Famcue.wgt](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.wgt) | Install with Apps2Samsung or Tizen Studio. |
 | Android 7+ | [Famcue.apk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.apk) | Allow installing apps from this source when asked. |
 | Windows 10 / 11 | [Famcue-Setup.exe](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue-Setup.exe) | Not code-signed: if SmartScreen warns, choose *More info* > *Run anyway*. |
+| Linux x86_64 (Ubuntu 22.04, Debian 12, Fedora 38 or newer) | [Famcue.AppImage](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.AppImage) | Make it executable (`chmod +x Famcue.AppImage`) and open it. If it does not start, install `libfuse2`. |
 
 All versions are on the [Releases](https://github.com/VMrenato/famcue-downloads/releases) page.
 
@@ -17,6 +18,8 @@ Check a file against [SHA256SUMS.txt](https://github.com/VMrenato/famcue-downloa
 ```
 Get-FileHash .\Famcue-Setup.exe -Algorithm SHA256
 ```
+
+or on Linux: `sha256sum Famcue.AppImage`
 
 What changed in each version: https://famcue.app/novidades
 
