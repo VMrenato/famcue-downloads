@@ -1,0 +1,49 @@
+{
+  "name": "Famcue",
+  "identifier": "app.famcue.source",
+  "subtitle": "Famcue for iPhone and iPad",
+  "description": "The official source of Famcue, a media player for your own IPTV lists (M3U, Xtream) and Stremio addons. Famcue does not provide any content.",
+  "iconURL": "https://famcue.app/icons/icon-512.png",
+  "website": "https://famcue.app",
+  "tintColor": "#FF4A3D",
+  "featuredApps": [
+    "app.famcue.player"
+  ],
+  "apps": [
+    {
+      "name": "Famcue",
+      "bundleIdentifier": "app.famcue.player",
+      "developerName": "Famcue",
+      "subtitle": "Your IPTV lists, with quick zapping and a guide.",
+      "localizedDescription": "Famcue plays your own IPTV lists (M3U, Xtream) and Stremio addons: live channels with a guide, films and series, audio tracks and subtitles. Sign in with your Famcue account; lists and addons are managed at famcue.app. Famcue does not provide any content: only add lists and addons you have the right to use.",
+      "iconURL": "https://famcue.app/icons/icon-512.png",
+      "tintColor": "#FF4A3D",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.0.2",
+          "buildVersion": "2000299",
+          "date": "2026-12-01",
+          "localizedDescription": "Famcue 2.0.2. What changed: https://famcue.app/novidades",
+          "downloadURL": "https://github.com/VMrenato/famcue-downloads/releases/download/v2.0.2/Famcue.ipa",
+          "size": 14006421,
+          "sha256": "0eafdfc6c5bf5c597e2a2fd1dbe081bf90589b8ffc6262da21bf9cd4bf99f7bb",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.0.2",
+      "versionDate": "2026-12-01",
+      "versionDescription": "Famcue 2.0.2. What changed: https://famcue.app/novidades",
+      "downloadURL": "https://github.com/VMrenato/famcue-downloads/releases/download/v2.0.2/Famcue.ipa",
+      "size": 14006421,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Famcue opens lists and channels from servers on your home network."
+        }
+      }
+    }
+  ],
+  "news": []
+}
