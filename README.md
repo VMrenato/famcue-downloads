@@ -7,8 +7,10 @@ Get them from **https://famcue.app/baixar**, or directly here:
 | Platform | File | Notes |
 | --- | --- | --- |
 | Samsung TV (Tizen 4+, 2018 models and newer) | [Famcue.wgt](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.wgt) | Install with Apps2Samsung or Tizen Studio. |
+| LG TV (webOS 4+, 2018 models and newer) | [Famcue.ipk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.ipk) | Install in webOS Developer Mode (webOS Dev Manager or ares-install). |
 | Android 7+ | [Famcue.apk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.apk) | Allow installing apps from this source when asked. |
 | Windows 10 / 11 | [Famcue-Setup.exe](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue-Setup.exe) | Not code-signed: if SmartScreen warns, choose *More info* > *Run anyway*. |
+| Linux x86_64 (Ubuntu 22.04, Debian 12, Fedora 38 or newer) | [Famcue.AppImage](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.AppImage) | Make it executable and open it; if it does not start, install libfuse2. |
 
 All versions are on the [Releases](https://github.com/VMrenato/famcue-downloads/releases) page.
 
