@@ -22,13 +22,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "2.2.0",
-          "buildVersion": "2020099",
+          "version": "2.3.0",
+          "buildVersion": "2030099",
           "date": "2026-12-18",
-          "localizedDescription": "Famcue 2.2.0. What changed: https://famcue.app/novidades",
-          "downloadURL": "https://github.com/VMrenato/famcue-downloads/releases/download/v2.2.0/Famcue.ipa",
-          "size": 14030378,
-          "sha256": "3a328f215a71b881acc7e057e5512132dde5b58615efc728880b5b1e9a38e581",
+          "localizedDescription": "Famcue 2.3.0. What changed: https://famcue.app/novidades",
+          "downloadURL": "https://github.com/VMrenato/famcue-downloads/releases/download/v2.3.0/Famcue.ipa",
+          "size": 14045304,
+          "sha256": "757def467ef630cf0cd684ca64643b6ea1950b226c074ff1683805fc0cc86152",
           "minOSVersion": "15.0"
         },
         {
@@ -102,11 +102,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "2.2.0",
+      "version": "2.3.0",
       "versionDate": "2026-12-18",
-      "versionDescription": "Famcue 2.2.0. What changed: https://famcue.app/novidades",
-      "downloadURL": "https://github.com/VMrenato/famcue-downloads/releases/download/v2.2.0/Famcue.ipa",
-      "size": 14030378,
+      "versionDescription": "Famcue 2.3.0. What changed: https://famcue.app/novidades",
+      "downloadURL": "https://github.com/VMrenato/famcue-downloads/releases/download/v2.3.0/Famcue.ipa",
+      "size": 14045304,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
