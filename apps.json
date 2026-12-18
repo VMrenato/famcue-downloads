@@ -24,11 +24,11 @@
         {
           "version": "2.1.1",
           "buildVersion": "2010199",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "localizedDescription": "Famcue 2.1.1. What changed: https://famcue.app/novidades",
           "downloadURL": "https://github.com/VMrenato/famcue-downloads/releases/download/v2.1.1/Famcue.ipa",
-          "size": 14029624,
-          "sha256": "7aecca8b405359c2f2eb1a71926cec89434150b4d562eceecaeffc4bfe59563c",
+          "size": 14030384,
+          "sha256": "d20fcc2d053af8c49a30c544c5bb3d24b9cab315b976933da8a20f98b4e73d77",
           "minOSVersion": "15.0"
         },
         {
@@ -96,7 +96,7 @@
       "versionDate": "2026-12-15",
       "versionDescription": "Famcue 2.1.1. What changed: https://famcue.app/novidades",
       "downloadURL": "https://github.com/VMrenato/famcue-downloads/releases/download/v2.1.1/Famcue.ipa",
-      "size": 14029624,
+      "size": 14030384,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
