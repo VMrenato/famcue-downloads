@@ -1,47 +1,48 @@
 # Famcue downloads
 
-Installers for **Famcue**, a media player for your own IPTV lists (M3U, Xtream) and Stremio addons.
+Famcue plays your own M3U and Xtream lists and Stremio addons. It includes live TV, a programme guide, films, series and scheduled events. Famcue supplies no content. Only use sources you have the right to access.
 
-Get them from **https://famcue.app/baixar**, or directly here:
+**Using 3.0.8 or an earlier v3 test build?** Install [3.0.9](https://github.com/VMrenato/famcue-downloads/releases/tag/v3.0.9) or a newer stable version manually once to receive future update notices.
 
-| Platform | File | Notes |
+## Latest stable downloads
+
+| Device | Download | Installation |
 | --- | --- | --- |
-| Samsung TV (Tizen 4+, 2018 models and newer) | [Famcue.wgt](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.wgt) | Install with Apps2Samsung or Tizen Studio. |
-| LG TV (webOS 4+, 2018 models and newer) | [Famcue.ipk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.ipk) | Install in webOS Developer Mode (webOS Dev Manager or ares-install). |
-| Android 7+ | [Famcue.apk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.apk) | Allow installing apps from this source when asked. |
-| iPhone and iPad (iOS 15+) | [Famcue.ipa](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.ipa) | Not signed: install it with AltStore or SideStore (see below). |
-| Windows 10 / 11 | [Famcue-Setup.exe](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue-Setup.exe) | Not code-signed: if SmartScreen warns, choose *More info* > *Run anyway*. |
-| Linux x86_64 (Ubuntu 22.04, Debian 12, Fedora 38 or newer) | [Famcue.AppImage](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.AppImage) | Make it executable and open it; if it does not start, install libfuse2. |
+| Windows 10 or 11 (x64) | [Famcue-Setup.exe](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue-Setup.exe) | Run the unsigned installer. It includes mpv. [Windows guide](https://famcue.app/en/windows) |
+| Linux (x86-64) | [Famcue.AppImage](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.AppImage) | Run `chmod +x Famcue.AppImage`, then `./Famcue.AppImage`. [Linux guide](https://famcue.app/en/linux) |
+| Samsung TV (Tizen 4+) | [Famcue.wgt](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.wgt) | Use Apps2Samsung or Tizen Studio to sign the package for your TV and install it in Developer Mode. [Samsung guide](https://famcue.app/en/samsung-tv) |
+| LG TV (webOS 4+) | [Famcue.ipk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.ipk) | Enable Developer Mode and install with webOS Dev Manager or `ares-install`. [LG guide](https://famcue.app/en/lg-tv) |
 
-### iPhone and iPad
+**Android** is pending release signing. There is no Android installer in 3.0.9.
 
-The iPhone app is installed with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io),
-which sign it on your phone with your own Apple ID (free) and renew it every 7 days.
-Add the Famcue source in AltStore or SideStore (Sources > +):
+Some devices still display “Famcue v3 beta” or “Famcue v3 teste”. The stable release keeps the same v3 app identities. Check the version number to identify your build.
 
-```
-https://raw.githubusercontent.com/VMrenato/famcue-downloads/main/apps.json
-```
+## How updates work
 
-New versions then show up in AltStore or SideStore by themselves.
+Starting with 3.0.9, Famcue checks [GitHub’s latest stable release](https://github.com/VMrenato/famcue-downloads/releases/latest) when you start the app. It caches the result for 12 hours. You’ll see a notice only if the release is newer and includes an installer for your device.
 
-All versions are on the [Releases](https://github.com/VMrenato/famcue-downloads/releases) page.
+Choose **Later** to hide that version for three days. When you’re ready, download the new package and install it using the same method as before. Famcue does not install updates automatically.
 
-Check a file against [SHA256SUMS.txt](https://github.com/VMrenato/famcue-downloads/releases/latest/download/SHA256SUMS.txt), for example on Windows:
+## Verify a download
 
-```
+Compare the SHA-256 hash of your file with its entry in [SHA256SUMS.txt](https://github.com/VMrenato/famcue-downloads/releases/latest/download/SHA256SUMS.txt). For older versions, use the checksum file from the [matching release](https://github.com/VMrenato/famcue-downloads/releases).
+
+On Windows, run this in PowerShell from the download folder.
+
+```powershell
 Get-FileHash .\Famcue-Setup.exe -Algorithm SHA256
 ```
 
-What changed in each version: https://famcue.app/novidades
+On Linux, run this from the download folder.
+
+```sh
+sha256sum Famcue.AppImage
+```
 
 ## About this repository
 
-This repository only hosts the installers. Famcue's source code is not public.
-Famcue does not provide any content: it plays the lists and addons you add yourself.
-Only add lists and addons you have the right to use.
+This public repository hosts installers and [release notes](https://github.com/VMrenato/famcue-downloads/releases). Famcue’s source code is private. Visit [famcue.app](https://famcue.app) to manage your lists, profiles and devices.
 
-Famcue is free to use under the terms in [LICENSE](LICENSE). Third-party software
-included in the apps is listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Famcue is free to use under the terms in [LICENSE](LICENSE). See [third-party notices](THIRD-PARTY-NOTICES.md) for software included in the apps.
 
-Contact: contato@famcue.app
+[Contact Famcue](mailto:contato@famcue.app)
