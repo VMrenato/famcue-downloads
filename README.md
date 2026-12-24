@@ -2,18 +2,19 @@
 
 Famcue plays your own M3U and Xtream lists and Stremio addons. It includes live TV, a programme guide, films, series and scheduled events. Famcue supplies no content. Only use sources you have the right to access.
 
-**Using 3.0.8 or an earlier v3 test build?** Install [3.0.9](https://github.com/VMrenato/famcue-downloads/releases/tag/v3.0.9) or a newer stable version manually once to receive future update notices.
+**Using 3.0.8 or an earlier v3 test build?** Install the [latest stable version](https://github.com/VMrenato/famcue-downloads/releases/latest) manually once to receive future update notices.
 
 ## Latest stable downloads
 
 | Device | Download | Installation |
 | --- | --- | --- |
+| Android | [Famcue.apk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.apk) | Open the signed APK to install or update the public app. The separate beta app uses a different package ID. |
 | Windows 10 or 11 (x64) | [Famcue-Setup.exe](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue-Setup.exe) | Run the unsigned installer. It includes mpv. [Windows guide](https://famcue.app/en/windows) |
 | Linux (x86-64) | [Famcue.AppImage](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.AppImage) | Run `chmod +x Famcue.AppImage`, then `./Famcue.AppImage`. [Linux guide](https://famcue.app/en/linux) |
 | Samsung TV (Tizen 4+) | [Famcue.wgt](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.wgt) | Use Apps2Samsung or Tizen Studio to sign the package for your TV and install it in Developer Mode. [Samsung guide](https://famcue.app/en/samsung-tv) |
 | LG TV (webOS 4+) | [Famcue.ipk](https://github.com/VMrenato/famcue-downloads/releases/latest/download/Famcue.ipk) | Enable Developer Mode and install with webOS Dev Manager or `ares-install`. [LG guide](https://famcue.app/en/lg-tv) |
 
-**Android** is pending release signing. There is no Android installer in 3.0.9.
+[Read the 3.0.10 release notes](https://github.com/VMrenato/famcue-downloads/releases/tag/v3.0.10).
 
 Some devices still display “Famcue v3 beta” or “Famcue v3 teste”. The stable release keeps the same v3 app identities. Check the version number to identify your build.
 
